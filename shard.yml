@@ -1,0 +1,10 @@
+name: ara3833
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Sign Language Diary — local diary of barriers and wins in libras & visual signs with a timeline (ARA 3833, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3833:
+    main: src/main.cr
